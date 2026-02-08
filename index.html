@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/Style.css">
+    <link rel="stylesheet" href="css/mediaquieriy.css">
+    <title>Blog Abdou</title>
+</head>
+<body>
+    <nav id = "dekstop-nav">
+        <div class="logo">
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+            Blog Abdou
+        </div>
+        <div>
+            <ul class="nav-links">
+                <li><a href="#acceuil">Acceuil</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projets">Mes projets</a></li>
+            </ul>
+        </div>
+    </nav>
+    <nav id="hamburger-nav">
+        <div class="logo">Blog Abdou</div>
+        <div class="hamburger-menu">
+            <div class="hamburger-icon" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <div class="menu-links">
+                <li><a href="#acceuil" onclick="toggleMenu()">Acceuil</a></li>
+                <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+                <li><a href="#projets" onclick="toggleMenu()">Mes projets</a></li>
+            </div>
+        </div>
+    </nav>
+    <section id="profile">
+        <div class="section__pic.container">
+            <img src="img/IMG_5171.jpg" alt="profile Abdou">
+        </div>
+        <div class="section__text">
+            <p class="section__text__p1"> hello , je suis</p>
+            <h1 class="title">Sawadogo Abdou</h1>
+            <p class="section__text__p2">Devellopeur Frontend et backend.Passionné par le développement web et les nouvelles technologies.</p>
+            <div class="btn-container">
+                <a href="img/cv.jpg"class="btn btn-color-2" download>Télécharger mon CV</a>
+                <a href="#contact-section" class="btn btn-color-2">Contacter-moi</a>
+            </div>
+            <div class="socials-container">
+                <img src="img/20673.png" alt="Mon profile facebook" class="Icon" onclick="location.href='https://www.facebook.com/?locale=fr_FR'">
+                <img src="img/25231.png" alt="Mon profile github" class="Icon" onclick="location.href='https://github.com/'">
+            </div>
+        </div>
+    </section>
+    <section class="destinations">
+        <h1 class="title">A propos de moi</h1>
+        <div class="desc-button">
+            <p class="small-desc">Je partage mes connaissances en informatique à travers des projets et des concepts modernes,où chaque sujet apporte une expérience d’apprentissage claire et concrète. </p>
+            <div class="buttons">
+                <button>
+                    <i class="fa-solid fa-chevron-left"></i>
+                </button>
+                <button class="second">
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+        <div class="gallerie">
+            <div class="image">
+                <img src="img/depositphotos_658616744-stock-photo-businessman-portrait-happy-executive-arms-removebg-preview.png" alt="">
+                <div class="description">
+                    <h1>Seul</h1>
+                    <p>Je vous fais découvrir l’informatique à travers des projets concrets</p>
+                </div>
+            </div>
+            <div class="image">
+                <img src="img/astuces-bien-travailler-en-equipe.fr.png" alt="">
+                <div class="description">
+                    <h1>En Equipe</h1>
+                    <p>Passionné par l’informatique, je développe des projets technologiques <br> tout en privilégiant le travail en équipe</p>
+                </div>
+            </div>
+            <div class="image">
+                <img src="img/chef-de-projet-informatique.jpg" alt="">
+                <div class="description">
+                    <h1>Moniteur</h1>
+                    <p>En tant que moniteur en informatique <br> j’accompagne et je forme en favorisant le travail en équipe</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="experience">
+        <p class="section__text__p1">Exploré</p>
+        <h1 class="title">Experience</h1>
+        <div class="experience-details-container">
+            <div class="About-containers">
+                <div class="details-container">
+                    <h2 class="experience-sub-title"> Devellopeur frontend</h2>
+                    <div class="article-container">
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>HTML</h3>
+                                <p>Experience</p>
+                            </div>
+                        </article>
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>CSS</h3>
+                                <p>Experience</p>
+                            </div>
+                        </article>
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>PYTHON</h3>
+                                <p>Experience</p>
+                            </div>
+                        </article>
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>JAVA</h3>
+                                <p>Moyen</p>
+                            </div>
+                        </article>
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>JAVASCRIPT</h3>
+                                <p>Débutant</p>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="article-container">
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>SQLite</h3>
+                                <p>Experience</p>
+                            </div>
+                        </article>
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>Posgrès</h3>
+                                <p>progrès</p>
+                            </div>
+                        </article>
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>phpAdmin</h3>
+                                <p>Experience</p>
+                            </div>
+                        </article>
+                        <article>
+                            <i class="fa-solid fa-check"></i>
+                            <div>
+                                <h3>SQL</h3>
+                                <p>Moyen</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projets">
+        <h1 class="title">Projets</h1>
+        <div class="projets-container">
+            <div class="projets-grid">
+                <div class="projet-card">
+                    <div class="projet-image-box">
+                        <img src="img/online-hotel-accommodation-booking-website-provide-modish-reservation-system-min.jpg" 
+                            alt="Projet 1" 
+                            class="projet-image">
+                    </div>
+                    <h2 class="projet-name">Premier Projet</h2>
+                    <div class="projet-buttons">
+                        <button class="projet-btn github-btn" 
+                                onclick="location.href='https://github.com/Abbou-Gani/Reservation-Hotel'">
+                            Reservation-Hotel
+                        </button>
+                        <button class="projet-btn demo-btn" 
+                                onclick="location.href='https://github.com/Abbou-Gani/Reservation-Hotel'">
+                            Live Demo
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="projet-card">
+                    <div class="projet-image-box">
+                        <img src="img/reservation_documents_empruntes_bibliotheques-ubmontaigne.png" 
+                            alt="Projet 2" 
+                            class="projet-image">
+                    </div>
+                    <h2 class="projet-name">Second Projet</h2>
+                    <div class="projet-buttons">
+                        <button class="projet-btn github-btn" 
+                                onclick="location.href='https://github.com/Abbou-Gani/Reservation-Hotel/blob/main/biblioth%C3%A8que.py'">
+                            Reservation-bibliothèque
+                        </button>
+                        <button class="projet-btn demo-btn" 
+                                onclick="location.href='https://github.com/Abbou-Gani/Reservation-Hotel'">
+                            Live Demo
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="projet-card">
+                    <div class="projet-image-box">
+                        <img src="img/images.jpg" 
+                            alt="Projet 3" 
+                            class="projet-image">
+                    </div>
+                    <h2 class="projet-name">Troisième Projet</h2>
+                    <div class="projet-buttons">
+                        <button class="projet-btn github-btn" 
+                                onclick="location.href='https://github.com/Abbou-Gani/projet-cave-boissons'">
+                            Cave à boisson
+                        </button>
+                        <button class="projet-btn demo-btn" 
+                                onclick="location.href='https://github.com/Abbou-Gani/Reservation-Hotel'">
+                            Live Demo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact-section" class="contact-section">
+        <h2>Me contacter</h2>
+        <form action="https://formspree.io/f/xbdykzge" method="POST">
+            <div class="form-group">
+                <label>Nom complet</label>
+                <input type="text" name="name" placeholder="Ex: Abdou Sawadogo" required>
+            </div>
+            <div class="form-group">
+                <label>Votre Email</label>
+                <input type="email" name="email" placeholder="exemple@mail.com" required>
+            </div>
+            <div class="form-group">
+                <label>Message</label>
+                <textarea name="message" placeholder="Votre message ici..." required></textarea>
+            </div>
+            <input type="hidden" name="_next" value="http://localhost/index.html">
+            <button type="submit" class="btn-submit">Envoyer le message</button>
+        </form>
+    </section>
+    <footer>
+        <div class="logo">
+            <p>Bloc Abdou <span>.</span></p>
+        </div>
+
+        <p class="right-footer"> Tout droit reserver <span>&copy; 2026</span> </p>
+    </footer>
+    
+    <script src="Script.js"></script>
+</body>
+</html>
