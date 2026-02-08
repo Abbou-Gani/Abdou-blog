@@ -1,0 +1,131 @@
+@media screen and (max-width:1200px) {
+    #dekstop-nav{
+        display: none;
+    }
+    #hamburger-nav{
+        display: flex;
+    }
+    
+}
+@media screen and (max-width: 900px) {
+    #profile {
+        flex-direction: column;
+        height: auto;
+        gap: 2rem;
+        margin-top: 5rem;
+    }
+    .section__pic\.container {
+        width: 280px;
+        height: 280px;
+    }
+    .title {
+        font-size: 2.5rem;
+    }
+}
+@media (max-width: 900px) {
+    .desc-button {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .gallerie {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    #experience {
+        padding: 3rem 1rem;
+    }
+    
+    .details-container {
+        padding: 2rem;
+    }
+    
+    .experience-sub-title {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+    
+    .article-container {
+        gap: 1rem;
+    }
+    
+    article {
+        min-width: 160px;
+        padding: 0.8rem 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    #experience .title {
+        font-size: 2rem;
+    }
+    
+    .article-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    article {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 1024px) {
+    .projets-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+}
+
+@media (max-width: 768px) {
+    #projets {
+        padding: 40px 15px;
+    }
+    
+    #projets .title {
+        font-size: 2.2rem;
+    }
+    
+    .projets-grid {
+        grid-template-columns: 1fr;
+        max-width: 500px;
+        margin: 0 auto;
+        gap: 30px;
+    }
+    
+    .projet-image-box {
+        height: 300px;
+        padding: 20px;
+    }
+    
+    .projet-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    
+    .projet-btn {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+@media (max-width: 480px) {
+    .projet-image-box {
+        height: 280px;
+        padding: 15px;
+    }
+    
+    .projet-name {
+        font-size: 1.3rem;
+        margin: 15px 0 12px;
+    }
+    
+    .projet-btn {
+        padding: 10px 20px;
+        font-size: 0.95rem;
+    }
+}
